@@ -23,6 +23,12 @@ def main():
                     matrix = create_manual(rows, cols)
                 elif sub == "2":
                     matrix = create_auto(rows, cols)
+                elif choice == "3":
+                    if matrix is None:
+                        print("Массив ещё не создан.")
+                else:
+                    print("\nТекущий массив:")
+                    print(matrix)
         elif choice == "5":
             print("Выход.")
             break
