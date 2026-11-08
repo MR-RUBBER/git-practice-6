@@ -33,3 +33,7 @@ def func_21(matrix):
     best_col = int(np.argmax(col_sums))
     print(f"\nСуммы столбцов: {col_sums}")
     print(f"Столбец с наибольшей суммой: {best_col} (сумма = {col_sums[best_col]})")
+
+def func_22(matrix):
+    total = int(np.sum(matrix[matrix % 2 == 0]))
+    print(f"\nСумма всех чётных элементов: {total}")
