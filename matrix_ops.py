@@ -46,4 +46,10 @@ def func_3(matrix):
         print("\nИндексы отрицательных элементов (строка, столбец):")
         for pos in negatives:
             print(f"  ({pos[0]}, {pos[1]}) -> {matrix[pos[0], pos[1]]}")
+
+def func_17(matrix):
+    result = np.sort(matrix, axis=0)
+    print("\nМатрица после сортировки каждого столбца по возрастанию:")
+    print(result)
+    return result
             
