@@ -37,3 +37,13 @@ def func_21(matrix):
 def func_22(matrix):
     total = int(np.sum(matrix[matrix % 2 == 0]))
     print(f"\nСумма всех чётных элементов: {total}")
+
+def func_3(matrix):
+    negatives = np.argwhere(matrix < 0)
+    if len(negatives) == 0:
+        print("\nОтрицательных элементов нет.")
+    else:
+        print("\nИндексы отрицательных элементов (строка, столбец):")
+        for pos in negatives:
+            print(f"  ({pos[0]}, {pos[1]}) -> {matrix[pos[0], pos[1]]}")
+            
