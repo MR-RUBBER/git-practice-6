@@ -1,6 +1,7 @@
 from menu import show_main_menu, input_size, pause, show_create_menu
 from matrix_ops import create_manual, create_auto
-
+from menu import show_main_menu, input_size, pause, show_create_menu, show_functions_menu
+from matrix_ops import create_manual, create_auto, func_6
 
 def main():
     rows = cols = 0
@@ -26,6 +27,18 @@ def main():
                 elif choice == "3":
                     if matrix is None:
                         print("Массив ещё не создан.")
+                elif choice == "4":
+                    if matrix is None:
+                        print("Сначала создайте массив (пункт 2).")
+                    else:
+                        show_functions_menu()
+                        f = input("Выберите функцию: ").strip().lower()
+                    if f == "a":
+                        func_6(matrix)
+                    elif f == "0":
+                        pass
+                    else:
+                        print("Неверный выбор.")
                 else:
                     print("\nТекущий массив:")
                     print(matrix)

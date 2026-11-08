@@ -19,3 +19,11 @@ def create_auto(rows, cols):
     matrix = np.random.randint(0, 101, size=(rows, cols))
     print("\nМатрица заполнена случайными числами от 0 до 100.")
     return matrix
+
+def func_6(matrix):
+    print("\nСуммы по строкам:")
+    for i, row in enumerate(matrix):
+        print(f"  Строка {i}: {sum(row)}")
+    print("\nСуммы по столбцам:")
+    for j in range(matrix.shape[1]):
+        print(f"  Столбец {j}: {sum(matrix[:, j])}")
