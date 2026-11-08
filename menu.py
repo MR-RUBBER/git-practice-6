@@ -1,0 +1,25 @@
+def show_main_menu():
+    print("\n" + "=" * 40)
+    print("ГЛАВНОЕ МЕНЮ")
+    print("=" * 40)
+    print("1. Ввод размера массива")
+    print("2. Создание массива")
+    print("3. Просмотр созданного массива")
+    print("4. Выполнение функций")
+    print("5. Выход")
+
+
+def input_size():
+    while True:
+        try:
+            rows = int(input("Введите количество строк: "))
+            cols = int(input("Введите количество столбцов: "))
+            if rows > 0 and cols > 0:
+                return rows, cols
+            print("Размеры должны быть положительными.")
+        except ValueError:
+            print("Ошибка: введите целое число.")
+
+
+def pause():
+    input("\nНажмите Enter для продолжения...")
