@@ -27,3 +27,9 @@ def func_6(matrix):
     print("\nСуммы по столбцам:")
     for j in range(matrix.shape[1]):
         print(f"  Столбец {j}: {sum(matrix[:, j])}")
+
+def func_21(matrix):
+    col_sums = [sum(matrix[:, j]) for j in range(matrix.shape[1])]
+    best_col = int(np.argmax(col_sums))
+    print(f"\nСуммы столбцов: {col_sums}")
+    print(f"Столбец с наибольшей суммой: {best_col} (сумма = {col_sums[best_col]})")
