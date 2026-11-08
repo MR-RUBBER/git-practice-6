@@ -2,7 +2,7 @@ from menu import show_main_menu, input_size, pause, show_create_menu
 from matrix_ops import create_manual, create_auto
 from menu import show_main_menu, input_size, pause, show_create_menu, show_functions_menu
 from matrix_ops import create_manual, create_auto, func_6
-from matrix_ops import func_21, func_22, func_3
+from matrix_ops import func_21, func_22, func_3, func_17
 def main():
     rows = cols = 0
     matrix = None
@@ -43,6 +43,8 @@ def main():
                         func_22(matrix)
                     elif f == "d":
                         func_3(matrix)
+                    elif f == "e":
+                        matrix = func_17(matrix)
 
                     else:
                         print("Неверный выбор.")
